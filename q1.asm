@@ -1,0 +1,3 @@
+MOV A,#221
+MOV B,#20
+MUL AB
